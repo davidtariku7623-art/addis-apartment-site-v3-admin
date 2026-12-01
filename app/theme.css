@@ -25,11 +25,19 @@ body h3 {
   letter-spacing: -0.01em;
 }
 
+/* HEADER — improved visibility */
 body .site-header {
-  background: #151d1b;
+  background: #101614;
+  border-bottom: 1px solid #394640;
 }
 
-body .brand {
+body .site-header .brand,
+body .site-header .brand span,
+body .site-header nav a {
+  color: #ffffff !important;
+}
+
+body .site-header .brand {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -37,6 +45,16 @@ body .brand {
   letter-spacing: 0.14em;
   font-weight: 700;
   font-size: 0.95rem;
+}
+
+body .site-header nav a {
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+body .site-header nav a:hover {
+  color: var(--gold) !important;
 }
 
 body .brand img {
