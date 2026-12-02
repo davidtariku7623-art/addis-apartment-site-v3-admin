@@ -112,8 +112,7 @@ export default function RootLayout({
             </p>
 
             <p className="muted small">
-              © 2026 {siteConfig.brandName}. All listings shown are fictional
-              samples for development.
+              © 2026 {siteConfig.brandName}. All rights reserved.
             </p>
           </div>
         </footer>
