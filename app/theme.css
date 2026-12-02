@@ -343,3 +343,96 @@ body .hero.main-hero .lead {
 #faq details p {
   color: #d3dcd8;
 }
+
+/* =================================
+   LUCY DISCOVERY - GLOBAL READABILITY
+   ================================= */
+
+/* Cards, locations, forms and information boxes */
+body .card,
+body .area-tile,
+body .unit,
+body .facts li,
+body .empty,
+body details,
+body .unit-details {
+  background: #202b28;
+  color: #f1f4f2;
+  border-color: #394640;
+}
+
+/* Main card and location text */
+body .card h3,
+body .area-tile,
+body .area-tile b,
+body .unit h3,
+body .unit-details summary,
+body details summary,
+body .facts li {
+  color: #f1f4f2;
+}
+
+/* Descriptions and secondary text */
+body .card .muted,
+body .area-tile .muted,
+body .card .price small,
+body .avail,
+body .unit p,
+body .unit-details,
+body details {
+  color: #c5d0cb;
+}
+
+/* Prices */
+body .price {
+  color: #e6c27a;
+}
+
+body .avail.yes {
+  color: #72d69b;
+}
+
+/* Verified labels */
+body .badge {
+  background: #b8924a;
+  color: #101614;
+}
+
+/* Links inside page content */
+body main a:not(.btn):not(.area-tile) {
+  color: #e2bd72;
+}
+
+/* Location hover */
+body .area-tile:hover {
+  border-color: #b8924a;
+}
+
+/* Forms: light fields with readable dark text */
+body .admin-form input,
+body .admin-form select,
+body .admin-form textarea,
+body .filters select,
+body .filters input {
+  background: #f8f7f2;
+  color: #1d2523;
+  border-color: #68776f;
+}
+
+/* Placeholder text */
+body .admin-form input::placeholder,
+body .admin-form textarea::placeholder {
+  color: #68736e;
+}
+
+/* Outline buttons */
+body .btn.ghost {
+  color: #e2bd72;
+  border-color: #b8924a;
+}
+
+/* Keep card buttons readable */
+body .card .btn,
+body .unit .btn {
+  color: #ffffff;
+}
