@@ -1,4 +1,4 @@
-
+import LucyIntro from "../components/LucyIntro";
 import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
@@ -52,7 +52,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <header className="site-header">
+  <LucyIntro />
+  <header className="site-header">
           <div className="container bar">
             <Link href="/" className="brand">
               <img
