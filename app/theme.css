@@ -1,40 +1,89 @@
 
-/* Lucy Discovery — Deep charcoal and gold theme */
+/* ==========================================
+   LUCY DISCOVERY — MIDNIGHT & GOLD
+   Midnight • Champagne Gold • Warm Ivory
+   ========================================== */
 
-html:root {
-  --ink: #1d2523;
-  --muted: #aebbb6;
-  --bg: #151d1b;
-  --alt: #202b28;
-  --line: #394640;
-  --brand: #1f5c55;
-  --brand-dark: #164641;
-  --gold: #b8924a;
+:root {
+  --ink: #151923;
+  --muted: #777777;
+  --bg: #F7F4ED;
+  --alt: #EEE9DF;
+  --line: #DED6C8;
+  --brand: #C5A46D;
+  --brand-dark: #A88750;
+  --gold: #C5A46D;
+  --charcoal: #151923;
+  --cream: #F7F4ED;
+}
+
+/* GLOBAL COLOURS */
+
+html,
+body {
+  background: #F7F4ED !important;
+  color: #151923 !important;
 }
 
 body {
-  background: #151d1b;
-  color: #f1f4f2;
+  margin: 0;
+}
+
+body main {
+  background: #F7F4ED;
+  color: #151923;
 }
 
 body h1,
 body h2,
 body h3 {
+  color: #151923;
   font-family: Georgia, "Times New Roman", serif;
   font-weight: 600;
   letter-spacing: -0.01em;
 }
 
-/* HEADER — improved visibility */
+body p {
+  color: inherit;
+}
+
+body .muted {
+  color: #777777 !important;
+}
+
+/* PAGE BACKGROUNDS */
+
+body .section,
+body main > .container.section,
+body main > section {
+  background-color: #F7F4ED;
+  color: #151923;
+}
+
+body .alt {
+  background-color: #EEE9DF !important;
+  color: #151923;
+}
+
+body .empty {
+  background: #F7F4ED;
+  color: #777777;
+}
+
+/* HEADER */
+
 body .site-header {
-  background: #101614;
-  border-bottom: 1px solid #394640;
+  background: #151923 !important;
+  border-bottom: 1px solid #C5A46D;
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 body .site-header .brand,
 body .site-header .brand span,
 body .site-header nav a {
-  color: #ffffff !important;
+  color: #F7F4ED !important;
 }
 
 body .site-header .brand {
@@ -54,34 +103,33 @@ body .site-header nav a {
 }
 
 body .site-header nav a:hover {
-  color: var(--gold) !important;
+  color: #C5A46D !important;
 }
 
 body .brand img {
   display: block;
 }
 
-body .site-footer {
-  background: #101614;
+/* HERO */
+
+body .hero {
+  background-color: #151923 !important;
+  color: #F7F4ED !important;
 }
 
-body .hero .btn:hover,
-body .btn.gold:hover {
-  background: #9a7a3c;
+body .hero h1,
+body .hero h2,
+body .hero h3,
+body .hero p {
+  color: #F7F4ED !important;
 }
 
-body .btn.gold {
-  background: var(--gold);
-  color: #fff;
-}
-
-/* Hero */
 body .hero.main-hero {
   background:
-    linear-gradient(rgba(14,40,37,.68), rgba(14,40,37,.84)),
+    linear-gradient(rgba(21, 25, 35, .60), rgba(21, 25, 35, .82)),
     url("/hero.jpg") center / cover no-repeat,
-    #1f5c55;
-  color: #ffffff;
+    #151923 !important;
+  color: #F7F4ED;
   padding: 104px 0 96px;
 }
 
@@ -103,7 +151,7 @@ body .hero.main-hero .lead {
   letter-spacing: .26em;
   text-transform: uppercase;
   font-size: .78rem;
-  color: var(--gold);
+  color: #C5A46D;
   margin: 0 0 18px;
 }
 
@@ -115,7 +163,55 @@ body .hero.main-hero .lead {
   opacity: .9;
 }
 
-/* Three service boxes */
+/* BUTTONS */
+
+body .btn {
+  background: #C5A46D;
+  color: #151923;
+  border: 1px solid transparent;
+  transition: background .2s ease, transform .2s ease;
+}
+
+body .btn:hover {
+  background: #A88750;
+  color: #151923;
+}
+
+body .hero .btn,
+body .btn.gold {
+  background: #C5A46D;
+  color: #151923;
+}
+
+body .hero .btn:hover,
+body .btn.gold:hover {
+  background: #A88750;
+  color: #151923;
+}
+
+body .btn.ghost {
+  background: transparent;
+  color: #151923 !important;
+  border: 1px solid #C5A46D;
+}
+
+body .btn.ghost:hover {
+  background: #151923;
+  color: #F7F4ED !important;
+}
+
+body .btn.wa {
+  background: #28784B;
+  color: #FFFFFF;
+}
+
+body .btn.tg {
+  background: #2876A9;
+  color: #FFFFFF;
+}
+
+/* SERVICE BOXES */
+
 .cats {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -130,12 +226,12 @@ body .hero.main-hero .lead {
   border-radius: 12px;
   overflow: hidden;
   text-decoration: none;
-  color: #fff;
-  background-color: #2d4a46;
+  color: #FFFFFF;
+  background-color: #151923;
   background-size: cover;
   background-position: center;
   background-image:
-    linear-gradient(180deg, rgba(14,30,28,.10), rgba(14,30,28,.84)),
+    linear-gradient(180deg, rgba(21, 25, 35, .10), rgba(21, 25, 35, .84)),
     var(--img, none);
   transition: transform .2s ease;
 }
@@ -144,11 +240,21 @@ body .hero.main-hero .lead {
   transform: translateY(-3px);
 }
 
-.cat-accommodation { --img: url("/stays.jpg"); }
-.cat-exp { --img: url("/experiences.jpg"); }
-.cat-pkg { --img: url("/packages.jpg"); }
+.cat-accommodation {
+  --img: url("/stays.jpg");
+}
 
-.cat-text { padding: 24px; }
+.cat-exp {
+  --img: url("/experiences.jpg");
+}
+
+.cat-pkg {
+  --img: url("/packages.jpg");
+}
+
+.cat-text {
+  padding: 24px;
+}
 
 .cat b {
   display: block;
@@ -156,12 +262,14 @@ body .hero.main-hero .lead {
   font-size: 1.7rem;
   font-weight: 600;
   margin-bottom: 4px;
+  color: #FFFFFF;
 }
 
 .cat small {
   display: block;
   font-size: 1rem;
   opacity: .93;
+  color: #FFFFFF;
 }
 
 .cat-text::after {
@@ -169,123 +277,238 @@ body .hero.main-hero .lead {
   display: block;
   width: 40px;
   height: 2px;
-  background: var(--gold);
+  background: #C5A46D;
   margin-top: 14px;
 }
 
-/* Brand story */
+/* DARK BRAND STORY */
+
 .story {
-  background: #1b2523;
-  color: #f1f4f2;
+  background: #151923 !important;
+  color: #F7F4ED !important;
   text-align: center;
   padding: 80px 0;
 }
 
-.story h2 {
-  font-size: clamp(1.7rem, 4.5vw, 2.5rem);
-  max-width: 760px;
-  margin: 0 auto 18px;
+.story h2,
+.story h3 {
+  color: #F7F4ED !important;
 }
 
 .story .gold-rule,
 .discover .gold-rule {
   width: 56px;
   height: 2px;
-  background: var(--gold);
+  background: #C5A46D;
   margin: 0 auto 28px;
 }
 
 .story p {
   max-width: 680px;
   margin: 0 auto 1.1em;
-  color: #d3dcd8;
+  color: #D7D3CA !important;
   font-size: 1.05rem;
 }
 
 .story .closing {
-  color: var(--gold);
+  color: #C5A46D !important;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.3rem;
   margin-top: 1.6em;
 }
 
-/* Discover Ethiopia */
+/* DISCOVER SECTION */
+
 .discover {
   text-align: center;
   padding: 80px 0;
-  background: #151d1b;
-  color: #f1f4f2;
+  background: #F7F4ED !important;
+  color: #151923 !important;
 }
 
 .discover h2 {
   font-size: clamp(1.6rem, 4.2vw, 2.3rem);
   max-width: 720px;
   margin: 0 auto 18px;
+  color: #151923;
 }
 
 .discover p {
   max-width: 640px;
   margin: 0 auto 1.1em;
-  color: #d3dcd8;
+  color: #777777;
   font-size: 1.05rem;
 }
 
-/* How it works */
-.alt {
-  background: #202b28;
-  color: #f1f4f2;
+/* STEPS */
+
+body .steps {
+  color: #555555;
 }
 
-.alt h2 {
-  color: #f1f4f2;
-}
-
-.steps {
-  color: #d3dcd8;
-}
-
-.steps li {
+body .steps li {
   margin-bottom: 16px;
   line-height: 1.7;
 }
 
-.steps b {
-  color: var(--gold);
+body .steps b {
+  color: #151923;
 }
 
-/* FAQ */
-#faq {
-  background: #151d1b;
-  color: #f1f4f2;
+/* FAQ — COLOURS ONLY, CONTENT UNCHANGED */
+
+body #faq {
+  background: #F7F4ED;
+  color: #151923;
 }
 
-#faq h2 {
-  color: #f1f4f2;
+body #faq h2 {
+  color: #151923;
 }
 
-#faq details {
-  border-bottom: 1px solid var(--line);
-  padding: 18px 0;
-  color: #d3dcd8;
+body #faq details {
+  background: #F7F4ED;
+  border: 1px solid #DED6C8;
+  border-radius: 8px;
+  padding: 18px 20px;
+  margin-bottom: 12px;
+  color: #555555;
 }
 
-#faq summary {
-  color: #f1f4f2;
+body #faq summary {
+  color: #151923;
+  background: transparent;
   cursor: pointer;
   font-weight: 600;
 }
 
-#faq details p {
-  color: #bfcac5;
+body #faq details[open] {
+  background: #EEE9DF;
+}
+
+body #faq details p {
+  color: #777777;
   line-height: 1.7;
   margin-top: 12px;
 }
 
-/* Footer and buttons */
-.actions.center {
-  justify-content: center;
-  margin-top: 28px;
+/* CARDS AND INFORMATION BOXES */
+
+body .card,
+body .area-tile,
+body .unit,
+body .facts li,
+body .empty,
+body .unit-details {
+  background: #F7F4ED !important;
+  color: #151923;
+  border-color: #DED6C8 !important;
 }
+
+body .card h3,
+body .area-tile,
+body .area-tile b,
+body .unit h3,
+body .unit-details summary,
+body .facts li {
+  color: #151923;
+}
+
+body .card .muted,
+body .area-tile .muted,
+body .card .price small,
+body .avail,
+body .unit p,
+body .unit-details {
+  color: #777777;
+}
+
+body .card .photo {
+  background-color: #EEE9DF;
+}
+
+body .badge {
+  background: #C5A46D;
+  color: #151923;
+}
+
+/* PRICES AND AVAILABILITY */
+
+body .price {
+  color: #A88750;
+}
+
+body .avail.yes {
+  color: #28764D;
+}
+
+/* LINKS */
+
+body main a:not(.btn):not(.area-tile):not(.cat) {
+  color: #151923;
+}
+
+body .area-tile {
+  text-decoration: none;
+  transition: border-color .2s ease;
+}
+
+body .area-tile:hover {
+  border-color: #C5A46D !important;
+}
+
+/* FORMS */
+
+body input,
+body select,
+body textarea {
+  background: #F7F4ED;
+  color: #151923;
+  border-color: #DED6C8;
+}
+
+body .admin-form input,
+body .admin-form select,
+body .admin-form textarea,
+body .filters select,
+body .filters input {
+  background: #F7F4ED;
+  color: #151923;
+  border-color: #DED6C8;
+}
+
+body .admin-form input::placeholder,
+body .admin-form textarea::placeholder {
+  color: #858178;
+}
+
+/* BUTTON TEXT */
+
+body .card .btn,
+body .unit .btn {
+  color: #151923;
+}
+
+/* FOOTER */
+
+body .site-footer {
+  background: #151923 !important;
+  color: #F7F4ED !important;
+}
+
+body .site-footer h1,
+body .site-footer h2,
+body .site-footer h3,
+body .site-footer p,
+body .site-footer a {
+  color: #F7F4ED;
+}
+
+body .site-footer .muted {
+  color: #C5BFB3 !important;
+}
+
+/* RESPONSIVE */
 
 @media (min-width: 601px) {
   body .section {
@@ -320,124 +543,17 @@ body .hero.main-hero .lead {
   .tagline {
     margin-top: 26px;
   }
-}
 
-/* Fix FAQ question bars */
-#faq details {
-  background: #202b28;
-  border: 1px solid #394640;
-  border-radius: 8px;
-  padding: 18px 20px;
-  margin-bottom: 12px;
-}
-
-#faq summary {
-  color: #f1f4f2;
-  background: transparent;
-}
-
-#faq details[open] {
-  background: #26332f;
-}
-
-#faq details p {
-  color: #d3dcd8;
+  body .site-header {
+    position: static;
+  }
 }
 
 /* =================================
-   LUCY DISCOVERY - GLOBAL READABILITY
+   LUCY DISCOVERY CINEMATIC INTRO
+   PRESERVED
    ================================= */
 
-/* Cards, locations, forms and information boxes */
-body .card,
-body .area-tile,
-body .unit,
-body .facts li,
-body .empty,
-body details,
-body .unit-details {
-  background: #202b28;
-  color: #f1f4f2;
-  border-color: #394640;
-}
-
-/* Main card and location text */
-body .card h3,
-body .area-tile,
-body .area-tile b,
-body .unit h3,
-body .unit-details summary,
-body details summary,
-body .facts li {
-  color: #f1f4f2;
-}
-
-/* Descriptions and secondary text */
-body .card .muted,
-body .area-tile .muted,
-body .card .price small,
-body .avail,
-body .unit p,
-body .unit-details,
-body details {
-  color: #c5d0cb;
-}
-
-/* Prices */
-body .price {
-  color: #e6c27a;
-}
-
-body .avail.yes {
-  color: #72d69b;
-}
-
-/* Verified labels */
-body .badge {
-  background: #b8924a;
-  color: #101614;
-}
-
-/* Links inside page content */
-body main a:not(.btn):not(.area-tile) {
-  color: #e2bd72;
-}
-
-/* Location hover */
-body .area-tile:hover {
-  border-color: #b8924a;
-}
-
-/* Forms: light fields with readable dark text */
-body .admin-form input,
-body .admin-form select,
-body .admin-form textarea,
-body .filters select,
-body .filters input {
-  background: #f8f7f2;
-  color: #1d2523;
-  border-color: #68776f;
-}
-
-/* Placeholder text */
-body .admin-form input::placeholder,
-body .admin-form textarea::placeholder {
-  color: #68736e;
-}
-
-/* Outline buttons */
-body .btn.ghost {
-  color: #e2bd72;
-  border-color: #b8924a;
-}
-
-/* Keep card buttons readable */
-body .card .btn,
-body .unit .btn {
-  color: #ffffff;
-}
-
-/* Lucy Discovery cinematic intro */
 .lucy-intro {
   position: fixed;
   inset: 0;
@@ -446,8 +562,8 @@ body .unit .btn {
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background: #102b28;
-  color: #fff;
+  background: #151923;
+  color: #FFFFFF;
   animation: lucy-intro-exit 3s ease-in-out forwards;
 }
 
@@ -471,7 +587,7 @@ body .unit .btn {
 
 .lucy-intro__name {
   margin: 22px 0 8px;
-  color: #f3d28b;
+  color: #E5C58D;
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(1.5rem, 5vw, 2.5rem);
   letter-spacing: .16em;
@@ -479,7 +595,7 @@ body .unit .btn {
 
 .lucy-intro__tagline {
   margin: 0;
-  color: #eee5d2;
+  color: #EEE5D2;
   font-size: .8rem;
   letter-spacing: .22em;
 }
@@ -512,23 +628,41 @@ body .unit .btn {
   border: 1px solid rgba(255, 255, 255, .45);
   border-radius: 30px;
   background: transparent;
-  color: #fff;
+  color: #FFFFFF;
   cursor: pointer;
 }
 
 @keyframes lucy-golden-sweep {
-  from { left: -45%; }
-  to { left: 120%; }
+  from {
+    left: -45%;
+  }
+
+  to {
+    left: 120%;
+  }
 }
 
 @keyframes lucy-content-reveal {
-  from { opacity: 0; transform: translateY(12px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @keyframes lucy-intro-exit {
-  0%, 82% { opacity: 1; }
-  100% { opacity: 0; visibility: hidden; }
+  0%, 82% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
 }
 
 @media (max-width: 600px) {
@@ -542,7 +676,9 @@ body .unit .btn {
     letter-spacing: .14em;
   }
 }
-/* Calm intro for reduced-motion users */
+
+/* CALM INTRO FOR REDUCED-MOTION USERS */
+
 .lucy-intro--calm {
   animation: none;
 }
@@ -555,4 +691,119 @@ body .unit .btn {
   animation: none;
   opacity: 1;
   transform: none;
+}
+
+/* APARTMENT CARD — BETTER CONTRAST */
+
+body .card {
+  background: #F7F4ED !important;
+  color: #151923 !important;
+  border: 1px solid #DED6C8 !important;
+}
+
+body .card h2,
+body .card h3,
+body .card strong,
+body .card b {
+  color: #151923 !important;
+}
+
+body .card p,
+body .card .muted,
+body .card .location,
+body .card .price,
+body .card .avail {
+  color: #343944 !important;
+  opacity: 1 !important;
+}
+
+body .card .price {
+  color: #92703D !important;
+  font-weight: 700;
+}
+
+body .card .photo {
+  background: #EEE9DF !important;
+}
+
+/* LUCY — APARTMENT TEXT CLARITY */
+
+body .card,
+body .card * {
+  opacity: 1;
+}
+
+body .card h3 {
+  color: #151923 !important;
+  font-weight: 700 !important;
+}
+
+body .card p,
+body .card .muted,
+body .card .location,
+body .card .avail {
+  color: #292D36 !important;
+  font-weight: 600 !important;
+}
+
+body .card .price {
+  color: #92703D !important;
+  font-weight: 800 !important;
+  font-size: 1.15rem;
+}
+
+body .card strong,
+body .card b {
+  color: #151923 !important;
+  font-weight: 700 !important;
+}
+
+/* LUCY — ALL APARTMENT LISTING DETAILS */
+
+/* Apartment card text */
+body .card-body {
+  color: #151923 !important;
+  font-weight: 500 !important;
+}
+
+body .card-body h2,
+body .card-body h3,
+body .card-body strong,
+body .card-body b {
+  color: #151923 !important;
+  font-weight: 700 !important;
+}
+
+/* Location and descriptions */
+body .card-body p,
+body .card-body .muted,
+body .card-body span,
+body .card .location {
+  color: #343944 !important;
+  font-weight: 600 !important;
+}
+
+/* Prices */
+body .card-body .price,
+body .card .price {
+  color: #92703D !important;
+  font-weight: 800 !important;
+}
+
+/* Availability */
+body .card-body .avail,
+body .card .avail {
+  font-weight: 700 !important;
+}
+
+/* Area and apartment information */
+body .area-tile,
+body .area-tile span,
+body .area-tile b,
+body .unit,
+body .unit p,
+body .unit-details,
+body .facts li {
+  color: #292D36 !important;
+  font-weight: 600;
 }
