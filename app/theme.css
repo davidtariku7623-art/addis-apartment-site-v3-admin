@@ -127,7 +127,7 @@ body .hero p {
 body .hero.main-hero {
   background:
     linear-gradient(rgba(21, 25, 35, .60), rgba(21, 25, 35, .82)),
-    url("/hero.jpg") center / cover no-repeat,
+    url("/hero.avif") center / cover no-repeat,
     #151923 !important;
   color: #F7F4ED;
   padding: 104px 0 96px;
