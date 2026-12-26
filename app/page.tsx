@@ -23,7 +23,6 @@ export default function Home() {
           <p className="lead">
             From a place to feel at home to unforgettable adventures, we help you discover more, starting in Addis Ababa.
           </p>
-          <a className="btn gold" href="#explore">Start Exploring</a>
           <p className="tagline">{siteConfig.tagline}</p>
         </div>
       </section>
