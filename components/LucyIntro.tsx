@@ -17,8 +17,8 @@ export default function LucyIntro() {
     }
 
     const prefersReducedMotion = window.matchMedia(
-  "(prefers-reduced-motion: reduce)"
-).matches;
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
 
     setReducedMotion(prefersReducedMotion);
     setVisible(true);
@@ -49,8 +49,8 @@ export default function LucyIntro() {
       <div className="lucy-intro__content">
         <img
           className="lucy-intro__logo"
-          src="/logo-mark.svg"
-          alt=""
+          src="/logo.png.png"
+          alt="Lucy Discovery"
           width="100"
           height="100"
         />
