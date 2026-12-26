@@ -807,3 +807,37 @@ body .facts li {
   color: #292D36 !important;
   font-weight: 600;
 }
+
+/* =====================================
+   LUCY DISCOVERY — LUCY STORY BACKGROUND
+   ===================================== */
+
+body .story {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      rgba(21, 25, 35, 0.88),
+      rgba(21, 25, 35, 0.92)
+    ),
+    url("/lucy-skeleton.jpg") center 40% / cover no-repeat !important;
+  color: #F7F4ED !important;
+}
+
+body .story .container {
+  position: relative;
+  z-index: 1;
+}
+
+body .story h2 {
+  color: #E5C58D !important;
+}
+
+body .story p {
+  color: #F7F4ED !important;
+}
+
+body .story .closing {
+  color: #E5C58D !important;
+}
