@@ -1,3 +1,4 @@
+
 import LucyIntro from "../components/LucyIntro";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -52,17 +53,20 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-  <LucyIntro />
-  <header className="site-header">
+        <LucyIntro />
+
+        <header className="site-header">
           <div className="container bar">
             <Link href="/" className="brand">
               <img
-                src="/logo-mark.svg"
-                alt=""
-                width={34}
-                height={34}
+                src="/logo.png.png"
+                alt="Lucy Discovery"
+                style={{
+                  height: "48px",
+                  width: "auto",
+                  objectFit: "contain",
+                }}
               />
-              <span>{siteConfig.brandName}</span>
             </Link>
 
             <nav>
