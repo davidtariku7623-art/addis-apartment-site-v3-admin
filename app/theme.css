@@ -532,6 +532,11 @@ body .site-footer .muted {
     padding: 64px 0 56px;
   }
 
+  /* MOBILE: LOGO ONLY, NO NAVIGATION LINKS */
+  body .site-header nav {
+    display: none !important;
+  }
+
   .story {
     padding: 56px 0;
   }
